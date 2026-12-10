@@ -1,2 +1,2 @@
 # ISP-project-folder
-This is the project folder of my agent that i will develop as a part of ISP138.
+This is the project folder of our agent that we will develop as a part of ISP138.
